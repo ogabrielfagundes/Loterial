@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Loterial</string>
+    <string name="trevo">Trevo de 4 folhas</string>
+    <string name="announcement_megasena">Escolha de 6 a 20 números para o App gerar entre 60 números. Ganhe com 6, 5 ou 4 acertos.\nSão realizados dois sorteios semanais para você apostar e torcer para ficar milionário</string>
+    <string name="mega_rule">De 6 à 20 números</string>
+    <string name="quantity">Quantos números vai apostar?</string>
+    <string name="bets">Quantidade de apostas</string>
+    <string name="bets_quantity">Quantas apostas irá tentar?</string>
+    <string name="bets_generate">Gerar apostas</string>
+    <string name="error_bets">Máximo número de apostas permitidos: 10</string>
+    <string name="error_numbers_mega">Números devem ser de 6 á 20</string>
+    <string name="good_luck">Boa Sorte :)\n</string>
+    <string name="announcement_quina">Escolha de 5 a 15 números para o App gerar entre 80 números. Ganhe com 2, 3, 4 ou 5 acertos.\nSão realizados dois sorteios semanais para você apostar e torcer para ficar milionário</string>
+    <string name="quina_rule">De 5 à 15 números</string>
+    <string name="error_numbers_quina">Números devem ser de 5 à 15</string>
+    <string name="announcement_lotofacil">Escolha de 15 à 20 números para o App gerar entre 25 números. Ganhe com 11, 12 ou 13 acertos.\nSão realizados dois sorteios semanais para você apostar e torcer para ficar milionário</string>
+    <string name="lotofacil_rule">De 15 à 20 números</string>
+    <string name="error_numbers_lotofacil">Números devem ser de 15 à 20</string>
+    <string name="announcement_timemania">Escolha 10 números para o App gerar entre 80 números. Ganhe com 3, 4, 5, 6 ou 7 acertos.\\nSão realizados dois sorteios semanais para você apostar e torcer para ficar milionário</string>
+    <string name="timemania_rule">Somente 10 números</string>
+    <string name="error_numbers_timemania">Números devem ser 10 exatos</string>
+</resources>
