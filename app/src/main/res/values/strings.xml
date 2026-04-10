@@ -19,4 +19,12 @@
     <string name="announcement_timemania">Escolha 10 números para o App gerar entre 80 números. Ganhe com 3, 4, 5, 6 ou 7 acertos.\\nSão realizados dois sorteios semanais para você apostar e torcer para ficar milionário</string>
     <string name="timemania_rule">Somente 10 números</string>
     <string name="error_numbers_timemania">Números devem ser 10 exatos</string>
+    <string name="save">Salvar</string>
+    <string name="megasena">Megasena</string>
+    <string name="lotofacil">Lotofacil</string>
+    <string name="quina">Quina</string>
+    <string name="timemania">Timemania</string>
+    <string name="allbets">Ver todas</string>
+    <string name="list_response"> [%1$d] [%2$s]\n%3$s</string>
+    <string name="bet_rule">Regra de aposta</string>
 </resources>

@@ -2,9 +2,12 @@ package com.example.loterial.controller
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.example.loterial.view.detail.BetListDetailScreen
 import com.example.loterial.view.home.HomeScreen
 import com.example.loterial.view.lotofacil.LotoFacilScreen
 import com.example.loterial.view.megasena.MegaScreen
@@ -22,7 +25,8 @@ enum class AppRouter(val route: String) {
     MEGA_SENA("megasena"),
     QUINA("quina"),
     LOTOFACIL("lotofacil"),
-    TIMEMANIA("timemania")
+    TIMEMANIA("timemania"),
+    BET_LIST_DETAIL("betListDetail")
 }
 
 @Composable
@@ -45,17 +49,59 @@ fun LoteriaAppNavHost(navController: NavHostController) {
         }
 
         composable(AppRouter.MEGA_SENA.route) {
-            MegaScreen()
+            MegaScreen(
+                onBackClick = {
+                    navController.navigateUp()
+                },
+
+                onMenuClick = {
+                    navController.navigate(AppRouter.BET_LIST_DETAIL.route + "/$it")
+                }
+            )
         }
 
         composable(AppRouter.QUINA.route) {
-            QuinaScreen()
+            QuinaScreen (
+                onBackClick = {
+                    navController.navigateUp()
+                },
+
+                onMenuClick = {
+                    navController.navigate(AppRouter.BET_LIST_DETAIL.route + "/$it")
+                }
+            )
         }
         composable(AppRouter.LOTOFACIL.route) {
-            LotoFacilScreen()
+            LotoFacilScreen(
+                onBackClick = {
+                    navController.navigateUp()
+                },
+
+                onMenuClick = {
+                    navController.navigate(AppRouter.BET_LIST_DETAIL.route + "/$it")
+                }
+            )
         }
         composable(AppRouter.TIMEMANIA.route) {
-            TimeManiaScreen()
+            TimeManiaScreen(
+                onBackClick = {
+                    navController.navigateUp()
+                },
+
+                onMenuClick = {
+                    navController.navigate(AppRouter.BET_LIST_DETAIL.route + "/$it")
+                }
+            )
+        }
+        composable(
+            route = AppRouter.BET_LIST_DETAIL.route + "/{type}",
+            arguments = listOf(
+                navArgument("type") {
+                    type = NavType.StringType
+                }
+            )
+        ) {
+            BetListDetailScreen()
         }
     }
 }

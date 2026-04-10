@@ -15,6 +15,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.loterial.R
@@ -29,12 +30,13 @@ import com.example.loterial.ui.theme.Yellow
 @Composable
 fun HomeScreen(onClick: (MainItem) -> Unit) {
     val mainItems = mutableListOf(
-        MainItem(1, "Mega Sena", Green, R.drawable.trevo),
-        MainItem(2, "Quina", Blue, R.drawable.trevo_blue),
-        MainItem(3,"Lotofácil", Purple40,R.drawable.trevo_pink),
-        MainItem(4,"Timemania", Yellow,R.drawable.trevo_green)
+        MainItem(1, stringResource(id = R.string.megasena), Green, R.drawable.trevo),
+        MainItem(2, stringResource(id = R.string.quina), Blue, R.drawable.trevo_blue),
+        MainItem(3,stringResource(id = R.string.lotofacil), Purple40,R.drawable.trevo_pink),
+        MainItem(4,stringResource(id = R.string.timemania), Yellow,R.drawable.trevo_green)
     )
     Surface(
+
         modifier = Modifier.fillMaxSize(),
         color = MaterialTheme.colorScheme.background
     ) {
